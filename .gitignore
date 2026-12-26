@@ -1,4 +1,3 @@
-# yerel calisma notlari ve yapay zeka ayarlari
 CLAUDE.md
 CLAUDE.local.md
 AGENTS.md
@@ -7,7 +6,6 @@ skills/
 .claude/
 OGRENME-MERKEZI.md
 plan/
-# bilgisayara ozel ayar, imza, cikti
 yerel.ps1
 *.jks
 *.keystore

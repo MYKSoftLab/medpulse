@@ -36,7 +36,7 @@ powershell -ExecutionPolicy Bypass -File kadran\derle.ps1
 
 You'll get `kadran/medpulse.apk`, which you can install on the watch with adb.
 
-If you want to change the design, do it in `uret.py`. It writes `watchface.xml` and the text files, so anything you edit there by hand gets overwritten. File names and comments are in Turkish: *kadran* means watch face, *üret* means generate, *derle* means build.
+If you want to change the design, do it in `uret.py`. It writes `watchface.xml` and the text files, so anything you edit there by hand gets overwritten. File and variable names are in Turkish: *kadran* means watch face, *üret* means generate, *derle* means build.
 
 Found a bug, or is your job missing from the list? Open an issue.
 

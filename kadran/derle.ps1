@@ -1,5 +1,3 @@
-# Saatte deneme icin kadrani hazirlar (Play dosyasi degildir): medpulse.apk
-# Bilgisayara ozel yollar depoya girmeyen yerel.ps1 icinde verilir: $sdk, $a (anahtar dosyasi), $parola, $env:JAVA_HOME
 $ErrorActionPreference = 'Stop'
 if (-not (Test-Path "$PSScriptRoot\yerel.ps1")) { throw 'yerel.ps1 yok (README.md dosyasina bak)' }
 . "$PSScriptRoot\yerel.ps1"
