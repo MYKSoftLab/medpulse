@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="ad">MedPulse</string>
+<string name="renk">Color</string>
+<string name="yazi">Title</string>
+<string name="renk0">Red</string>
+<string name="renk1">Orange</string>
+<string name="renk2">Yellow</string>
+<string name="renk3">Green</string>
+<string name="renk4">Turquoise</string>
+<string name="renk5">Blue</string>
+<string name="renk6">Purple</string>
+<string name="renk7">Pink</string>
+<string name="renk8">White</string>
+<string name="yazi0">PARAMEDIC</string>
+<string name="yazi1">NURSE</string>
+<string name="yazi2">DOCTOR</string>
+<string name="yazi3">EMT</string>
+<string name="yazi4">EMS</string>
+<string name="yazi5">MEDIC</string>
+<string name="yazi6">SURGEON</string>
+<string name="yazi7">MIDWIFE</string>
+<string name="yazi8">DENTIST</string>
+<string name="yazi9">PHARMACIST</string>
+<string name="yazi10">THERAPIST</string>
+<string name="yazi11">CAREGIVER</string>
+<string name="yazi12">ICU</string>
+<string name="yazi13">ER</string>
+<string name="yazi14">PARAMEDİK</string>
+<string name="yazi15">HEMŞİRE</string>
+<string name="yazi16">DOKTOR</string>
+<string name="yazi17">HEKİM</string>
+<string name="yazi18">ATT</string>
+<string name="yazi19">EBE</string>
+<string name="yazi20">CERRAH</string>
+<string name="yazi21">DİŞ HEKİMİ</string>
+<string name="yazi22">ECZACI</string>
+<string name="yazi23">ACİL</string>
+<string name="yazi24">AMBULANS</string>
+</resources>
